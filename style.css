@@ -399,8 +399,7 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 }
 .hero-title em {
     display: block;
-    font-style: italic;
-    font-weight: 500;
+    font-style: normal;
     color: var(--gold-light);
 }
 
@@ -823,7 +822,7 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 .slogan-headline { text-wrap: balance; }
 .slogan-headline em {
     display: block;
-    font-style: italic;
+    font-style: normal;
     color: var(--gold);
 }
 
