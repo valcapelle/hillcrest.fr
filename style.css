@@ -133,6 +133,10 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 .section-title--light { color: var(--white); }
 .section-title--left::after { margin-left: 0; }
 
+/* En-tête aligné à gauche (destinations, FAQ) : casse la répétition des titres centrés */
+.section-header--split { text-align: left; }
+.section-header--split .section-intro { margin: 0; }
+
 .text-link {
     color: var(--navy);
     font-weight: 600;
@@ -631,17 +635,17 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 .england-bg {
     background:
         linear-gradient(to bottom, rgba(27,42,74,0) 30%, rgba(27,42,74,.6) 100%),
-        url('assets/images/lycee-uk.jpg') center 10%/ cover no-repeat;
+        url('assets/images/ecole-angleterre.jpg') center 30% / cover no-repeat;
 }
 .usa-bg {
     background:
         linear-gradient(to bottom, rgba(27,42,74,0) 30%, rgba(27,42,74,.6) 100%),
-        url('assets/images/lycee-us.jpg') center 10% / cover no-repeat;
+        url('assets/images/ecole-etats-unis.jpg') center 40% / cover no-repeat;
 }
 .canada-bg {
     background:
         linear-gradient(to bottom, rgba(27,42,74,0) 30%, rgba(27,42,74,.6) 100%),
-        url('assets/images/eleve-canada.jpg') center 35% / cover no-repeat;
+        url('assets/images/canada-rocheuses.jpg') center 60% / cover no-repeat;
 }
 .australie-bg {
     background:
@@ -651,7 +655,7 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 .nz-bg {
     background:
         linear-gradient(to bottom, rgba(27,42,74,0) 30%, rgba(27,42,74,.6) 100%),
-        url('assets/images/nouvelle-zelande.jpg') center / cover no-repeat;
+        url('assets/images/lyceens-nz.jpg') center 35% / cover no-repeat;
 }
 
 .programme-card-body { padding: 1.75rem; }
@@ -831,9 +835,6 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
     opacity: .7;
 }
 
-.slogan-cta {
-    margin-top: .4rem;
-}
 
 /* ---------- 13. Processus / Steps ---------- */
 .section--processus { background: var(--parchment); }
@@ -1141,6 +1142,7 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
     color: var(--error);
     border: 1px solid var(--error-border);
 }
+.form-result { margin-top: 0; }
 .form-result:focus { outline: none; }
 .form-result--error:focus-visible { outline: 2px solid var(--error); outline-offset: 2px; }
 
@@ -1237,6 +1239,66 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
 }
 
 /* ---------- 16. Footer ---------- */
+/* ---------- 16b. Barre d'action mobile ---------- */
+.mobile-cta { display: none; }
+
+@media (max-width: 767px) {
+    .mobile-cta {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: .6rem;
+        padding: .7rem var(--gutter) calc(.7rem + env(safe-area-inset-bottom));
+        background: rgba(17, 29, 53, .96);
+        box-shadow: 0 -6px 24px rgba(0,0,0,.18);
+        transform: translateY(110%);
+        visibility: hidden;
+        transition: transform var(--speed) var(--ease), visibility 0s linear var(--speed);
+    }
+    .mobile-cta.is-visible {
+        transform: translateY(0);
+        visibility: visible;
+        transition: transform var(--speed) var(--ease), visibility 0s;
+    }
+    .mobile-cta a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: .45rem;
+        min-height: 48px;
+        padding: 0 1.1rem;
+        border-radius: var(--r-pill);
+        font-weight: 600;
+        font-size: .9rem;
+    }
+    .mobile-cta-call {
+        color: var(--white);
+        border: 1.5px solid rgba(255,255,255,.45);
+    }
+    .mobile-cta-main {
+        background: var(--gold);
+        color: var(--navy);
+    }
+    .mobile-cta :focus-visible { outline-color: var(--gold); }
+    /* la barre ne masque jamais la fin du pied de page */
+    .site-footer { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+    /* coordonnées avant le formulaire */
+    .contact-aside { order: -1; }
+    /* voile du haut de page un peu plus dense : l'italique doré garde de la marge de contraste */
+    .hero-bg {
+        background:
+            linear-gradient(rgba(17,29,53,.9), rgba(27,42,74,.84)),
+            linear-gradient(to top, rgba(17,29,53,.6) 0%, transparent 40%);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .mobile-cta, .mobile-cta.is-visible { transition: none; }
+}
+
 .site-footer {
     background: var(--navy);
     color: rgba(255,255,255,.65);
@@ -1451,6 +1513,27 @@ h3 { font-size: clamp(1.1rem, 1.8vw, 1.3rem); }
     .nav-links { gap: 1.5rem; }
 
     .programmes-grid .programme-card { flex: 0 1 calc((100% - 4rem) / 3); }
+
+    .section--programmes .section-header--split {
+        display: grid;
+        grid-template-columns: .9fr 1.1fr;
+        gap: 3rem;
+        align-items: end;
+    }
+    .section--programmes .section-header--split .section-title { margin-bottom: 0; }
+
+    .faq-layout {
+        display: grid;
+        grid-template-columns: .8fr 1.2fr;
+        gap: 4rem;
+        align-items: start;
+    }
+    .faq-layout .section-header--split {
+        position: sticky;
+        top: calc(var(--header-h) + 2rem);
+        margin-bottom: 0;
+    }
+    .faq-layout .faq-list { max-width: none; margin: 0; }
     .programme-card-image { height: 220px; }
 }
 
