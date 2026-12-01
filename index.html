@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hillcrest — Scolarité à l'étranger pour lycéens français</title>
-    <meta name="description" content="Hillcrest accompagne les lycéens français dans leur intégration scolaire en Angleterre et aux États-Unis. Trimestre, semestre ou année scolaire complète.">
-    <meta property="og:title" content="Hillcrest — Scolarité à l'étranger">
-    <meta property="og:description" content="Intégration scolaire en Angleterre et aux États-Unis pour les lycéens français.">
+    <title>Hillcrest — Scolarité et séjours linguistiques à l'étranger</title>
+    <meta name="description" content="Hillcrest construit sur mesure le projet international de votre enfant, de 9 à 18 ans&nbsp;: scolarité en Angleterre, aux États-Unis, au Canada, en Australie ou en Nouvelle-Zélande, séjours linguistiques et certifications.">
+    <meta property="og:title" content="Hillcrest — Scolarité et séjours linguistiques à l'étranger">
+    <meta property="og:description" content="Des projets internationaux sur mesure pour les élèves de 9 à 18 ans&nbsp;: scolarité à l'étranger, séjours linguistiques et certifications.">
     <meta property="og:url" content="https://hillcrest.fr">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261201c">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+
+    <a href="#main" class="skip-link">Aller au contenu</a>
 
     <!-- ===== HEADER ===== -->
     <header class="site-header" id="top">
@@ -29,11 +32,14 @@
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
                 </button>
                 <ul class="nav-links">
-                    <li><a href="#programmes">Programmes</a></li>
-                    <li><a href="#pourquoi">Pourquoi Hillcrest</a></li>
+                    <li><a href="#offres">Nos programmes</a></li>
+                    <li><a href="#programmes">Scolarité</a></li>
+                    <li><a href="#encadrement">Encadrement</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-                <a href="#contact" class="btn btn-cta-nav">Demander un entretien</a>
+                <a href="tel:+33675304928" class="nav-phone">06&nbsp;75&nbsp;30&nbsp;49&nbsp;28</a>
+                <a href="#contact" class="btn btn-cta-nav">Demander un entretien conseil</a>
             </nav>
             <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -42,90 +48,185 @@
     </header>
     <div class="nav-overlay" id="nav-overlay"></div>
 
-    <main>
+    <main id="main">
 
         <!-- ===== HERO ===== -->
         <section class="hero" id="hero">
+            <div class="hero-photo" aria-hidden="true"></div>
             <div class="hero-bg" aria-hidden="true"></div>
             <div class="hero-grain" aria-hidden="true"></div>
             <div class="hero-content container">
-                <span class="hero-label">Scolarité à l'étranger</span>
-                <h1 class="hero-title">Offrez-leur le monde,<br>ils en reviendront grandis.</h1>
-                <p class="hero-subtitle">Hillcrest ouvre aux collégiens et lycéens les portes d’une immersion scolaire à l’international, pour vivre une expérience académique et humaine inoubliable, de quelques semaines à une année complète.</p>
-                <div class="hero-ctas">
-                    <a href="#programmes" class="btn btn-primary">Découvrir nos programmes</a>
-                    <a href="#contact" class="btn btn-outline">Nous contacter</a>
-                </div>
-            </div>
-            <a href="#trust" class="hero-scroll" aria-label="Défiler vers le bas">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </a>
-        </section>
-
-        <!-- ===== TRUST BAR ===== -->
-        <section class="trust-bar" id="trust">
-            <div class="container trust-bar-inner">
-                <div class="trust-item">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    <span>Plus de 15 ans d'expérience</span>
-                </div>
-                <div class="trust-item">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                    <span>Programmes sélectionnés</span>
-                </div>
-                <div class="trust-item">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    <span>Suivi personnalisé</span>
-                </div>
-                <div class="trust-item">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                    <span>Établissements partenaires reconnus</span>
+                <h1 class="hero-title">Offrez-leur le monde, <em>ils en reviendront grandis.</em></h1>
+                <div class="hero-aside">
+                    <p class="hero-subtitle">De 9 à 18 ans, Hillcrest construit avec vous le projet international de votre enfant&nbsp;: une scolarité dans un établissement étranger ou un séjour pour progresser en anglais et se certifier.</p>
+                    <div class="hero-ctas">
+                        <a href="#contact" class="btn btn-primary">Demander un entretien conseil</a>
+                        <a href="#offres" class="hero-link">
+                            Découvrir nos programmes
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </div>
+                    <ul class="hero-assurances">
+                        <li>Entretien conseil gratuit</li>
+                        <li>Sans engagement</li>
+                        <li>Agence basée à Toulouse</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- ===== PROGRAMMES ===== -->
-        <section class="section section--programmes" id="programmes">
+        <!-- ===== OFFRES ===== -->
+        <section class="section section--offres" id="offres">
             <div class="container">
                 <div class="section-header reveal">
                     <h2 class="section-title">Nos programmes</h2>
-                    <p class="section-intro">Grâce à nos programmes de scolarité intégrée, votre enfant est accueilli dans un établissement d'excellence et bénéficie d’une immersion totale dans la langue et la culture du pays.</p>
+                    <p class="section-intro">Quatre programmes, un même niveau d'exigence. Aucun projet ne ressemble à un autre&nbsp;: chacun fait l'objet d'une proposition personnalisée, construite après un entretien conseil.</p>
+                </div>
+                <div class="offres-grid">
+                    <article class="offre-card reveal" style="--delay: 0.1s">
+                        <span class="offre-numero" aria-hidden="true">I</span>
+                        <h3 class="offre-title">Année scolaire à l'étranger</h3>
+                        <p class="offre-meta">De 9 à 18 ans &middot; un semestre ou une année scolaire</p>
+                        <p class="offre-desc">Votre enfant devient élève à part entière d'un établissement en Angleterre, aux États-Unis, au Canada, en Australie ou en Nouvelle-Zélande. Nous identifions l'école qui lui correspond vraiment, puis l'accompagnons à chaque étape, de l'admission à la préparation du retour. Une année qui façonne durablement son anglais, son autonomie et son regard sur le monde.</p>
+                        <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger">
+                            Parler de ce projet
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </article>
+                    <article class="offre-card reveal" style="--delay: 0.2s">
+                        <span class="offre-numero" aria-hidden="true">II</span>
+                        <h3 class="offre-title">Immersion scolaire</h3>
+                        <p class="offre-meta">De 9 à 18 ans &middot; d'un mois à un trimestre</p>
+                        <p class="offre-desc">Le temps de partager la vie d'une classe étrangère, de découvrir un autre système scolaire et de gagner en aisance, sans s'éloigner longtemps de sa scolarité en France. Nous choisissons l'établissement et la période les plus pertinents&nbsp;: souvent le premier pas vers un projet plus ambitieux.</p>
+                        <a href="#contact" class="programme-card-link" data-projet="Immersion scolaire">
+                            Parler de ce projet
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </article>
+                    <article class="offre-card reveal" style="--delay: 0.3s">
+                        <span class="offre-numero" aria-hidden="true">III</span>
+                        <h3 class="offre-title">Séjours linguistiques</h3>
+                        <p class="offre-meta">De 9 à 18 ans &middot; vacances scolaires et été</p>
+                        <p class="offre-desc">Quelques semaines pour progresser en anglais, prendre confiance à l'oral et vivre la culture du pays. Parmi les nombreuses formules existantes, nous retenons celle qui correspond au niveau, au tempérament et aux objectifs de votre enfant, selon nos propres critères d'exigence.</p>
+                        <a href="#contact" class="programme-card-link" data-projet="Séjour linguistique">
+                            Parler de ce projet
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </article>
+                    <article class="offre-card reveal" style="--delay: 0.4s">
+                        <span class="offre-numero" aria-hidden="true">IV</span>
+                        <h3 class="offre-title">Certifications</h3>
+                        <p class="offre-meta">Selon l'âge et le niveau &middot; en séjour ou en préparation dédiée</p>
+                        <p class="offre-desc">Une certification reconnue valorise un dossier scolaire et prépare les candidatures à l'étranger. Nous déterminons laquelle viser, à quel moment, et la préparation la plus efficace pour l'obtenir&nbsp;:</p>
+                        <ul class="offre-list">
+                            <li>Cambridge B1 Preliminary <span class="offre-list-note">(PET)</span></li>
+                            <li>Cambridge B2 First <span class="offre-list-note">(FCE)</span></li>
+                            <li>Cambridge C1 Advanced <span class="offre-list-note">(CAE)</span></li>
+                            <li>Cambridge C2 Proficiency <span class="offre-list-note">(CPE)</span></li>
+                            <li>IELTS</li>
+                            <li>TOEFL</li>
+                        </ul>
+                        <a href="#contact" class="programme-card-link" data-projet="Certification">
+                            Parler de ce projet
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </article>
+                    <!-- STAND-BY : stages en entreprise masqués pour le moment, à réactiver plus tard
+                    <article class="offre-card reveal" style="--delay: 0.5s">
+                        <span class="offre-numero" aria-hidden="true">V</span>
+                        <h3 class="offre-title">Stages en entreprise</h3>
+                        <p class="offre-meta">À partir de 16 ans &middot; Malte, Dublin</p>
+                        <p class="offre-desc">Une première expérience professionnelle en anglais, à Malte ou à Dublin. Nous identifions le placement en entreprise et l'hébergement adaptés au profil de votre enfant, selon nos propres critères d'exigence.</p>
+                        <a href="#contact" class="programme-card-link" data-projet="Stage en entreprise">
+                            Parler de ce projet
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                    </article>
+                    -->
+                </div>
+                <div class="offres-cta reveal">
+                    <p class="offres-cta-title">Vous hésitez entre plusieurs programmes&nbsp;?</p>
+                    <p class="offres-cta-text">C'est précisément le rôle de l'entretien conseil. Nous prenons le temps de comprendre votre enfant, son niveau, ses envies et votre calendrier, puis nous vous recommandons la voie la plus juste.</p>
+                    <div class="offres-cta-actions">
+                        <a href="#contact" class="btn btn-primary">Demander un entretien conseil</a>
+                        <a href="tel:+33675304928" class="btn btn-phone" aria-label="Appeler Hillcrest au 06 75 30 49 28">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            06&nbsp;75&nbsp;30&nbsp;49&nbsp;28
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DESTINATIONS (SCOLARITÉ) ===== -->
+        <section class="section section--programmes" id="programmes">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Scolarité à l'étranger</h2>
+                    <p class="section-intro">Votre enfant est accueilli dans un établissement d'excellence et vit une immersion totale dans la langue et la culture du pays.</p>
                 </div>
                 <div class="programmes-grid">
                     <article class="programme-card reveal" style="--delay: 0.1s">
-                        <div class="programme-card-image england-bg" aria-hidden="true">
-                            <span class="programme-flag">&#127468;&#127463;</span>
-                        </div>
+                        <div class="programme-card-image england-bg" role="img" aria-label="Élèves devant un établissement scolaire britannique"></div>
                         <div class="programme-card-body">
                             <h3 class="programme-card-title">Angleterre</h3>
-                            <p class="programme-card-subtitle">Intégration scolaire en école britannique</p>
-                            <div class="programme-durations">
-                                <span class="pill">Un mois</span>
-                                <span class="pill">Un trimestre</span>
-                                <span class="pill">Un semestre</span>
-                                <span class="pill">Une année scolaire</span>
-                            </div>
-                            <p class="programme-card-desc">Intégrez un collège ou un lycée britannique, découvrez le système éducatif anglais réputé et progressez en anglais dans un cadre académique exigeant.</p>
-                            <a href="#contact" class="programme-card-link">
-                                En savoir plus
+                            <p class="programme-card-subtitle">Intégration en école britannique</p>
+                            <p class="programme-durations"><span class="visually-hidden">Durées possibles&nbsp;: </span>Un mois &middot; Un trimestre &middot; Un semestre &middot; Une année scolaire</p>
+                            <p class="programme-card-desc">Intégrez un collège ou un lycée britannique, découvrez un système éducatif réputé et progressez en anglais dans un cadre académique exigeant.</p>
+                            <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger" data-destination="Angleterre">
+                                Parler de ce projet
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                             </a>
                         </div>
                     </article>
-                    <article class="programme-card reveal" style="--delay: 0.25s">
-                        <div class="programme-card-image usa-bg" aria-hidden="true">
-                            <span class="programme-flag">&#127482;&#127480;</span>
-                        </div>
+                    <article class="programme-card reveal" style="--delay: 0.2s">
+                        <div class="programme-card-image usa-bg" role="img" aria-label="Lycée américain"></div>
                         <div class="programme-card-body">
                             <h3 class="programme-card-title">États-Unis</h3>
-                            <p class="programme-card-subtitle">Intégration scolaire en high school américaine</p>
-                            <div class="programme-durations">
-                                <span class="pill">Un semestre</span>
-                                <span class="pill">Une année scolaire</span>
-                            </div>
-                            <p class="programme-card-desc">Vivez l'expérience du high school américain&nbsp;: cours à la carte, activités extrascolaires, esprit communautaire et une immersion totale.</p>
-                            <a href="#contact" class="programme-card-link">
-                                En savoir plus
+                            <p class="programme-card-subtitle">Intégration en high school américaine</p>
+                            <p class="programme-durations"><span class="visually-hidden">Durées possibles&nbsp;: </span>Un semestre &middot; Une année scolaire</p>
+                            <p class="programme-card-desc">Vivez l'expérience du high school américain&nbsp;: cours à la carte, activités extrascolaires, esprit communautaire et immersion totale.</p>
+                            <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger" data-destination="États-Unis">
+                                Parler de ce projet
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="programme-card reveal" style="--delay: 0.3s">
+                        <div class="programme-card-image canada-bg" role="img" aria-label="Élève face à un lac des Rocheuses canadiennes"></div>
+                        <div class="programme-card-body">
+                            <h3 class="programme-card-title">Canada</h3>
+                            <p class="programme-card-subtitle">Intégration en école canadienne</p>
+                            <p class="programme-durations"><span class="visually-hidden">Durées possibles&nbsp;: </span>Un trimestre &middot; Un semestre &middot; Une année scolaire</p>
+                            <p class="programme-card-desc">Un système scolaire reconnu pour sa qualité et sa bienveillance, dans un pays aux grands espaces où la vie en plein air fait partie du quotidien.</p>
+                            <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger" data-destination="Canada">
+                                Parler de ce projet
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="programme-card reveal" style="--delay: 0.1s">
+                        <div class="programme-card-image australie-bg" role="img" aria-label="L'opéra de Sydney illuminé de nuit"></div>
+                        <div class="programme-card-body">
+                            <h3 class="programme-card-title">Australie</h3>
+                            <p class="programme-card-subtitle">Intégration en école australienne</p>
+                            <p class="programme-durations"><span class="visually-hidden">Durées possibles&nbsp;: </span>Un trimestre &middot; Un semestre &middot; Une année scolaire</p>
+                            <p class="programme-card-desc">Uniforme, sport, ouverture sur le monde&nbsp;: une pédagogie tournée vers l'autonomie. L'année scolaire commence en début d'année civile, nous vous aidons à caler le calendrier.</p>
+                            <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger" data-destination="Australie">
+                                Parler de ce projet
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="programme-card reveal" style="--delay: 0.2s">
+                        <div class="programme-card-image nz-bg" role="img" aria-label="Vue aérienne d'Auckland, en Nouvelle-Zélande"></div>
+                        <div class="programme-card-body">
+                            <h3 class="programme-card-title">Nouvelle-Zélande</h3>
+                            <p class="programme-card-subtitle">Intégration en école néo-zélandaise</p>
+                            <p class="programme-durations"><span class="visually-hidden">Durées possibles&nbsp;: </span>Un trimestre &middot; Un semestre &middot; Une année scolaire</p>
+                            <p class="programme-card-desc">Des établissements à taille humaine, un accueil chaleureux et une nature exceptionnelle&nbsp;: un cadre idéal pour une première grande expérience à l'étranger.</p>
+                            <a href="#contact" class="programme-card-link" data-projet="Année scolaire à l'étranger" data-destination="Nouvelle-Zélande">
+                                Parler de ce projet
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                             </a>
                         </div>
@@ -134,55 +235,61 @@
             </div>
         </section>
 
-        <!-- ===== POURQUOI HILLCREST ===== -->
-        <section class="section section--pourquoi" id="pourquoi">
+        <!-- ===== ENCADREMENT ET SUIVI ===== -->
+        <section class="section section--encadrement" id="encadrement">
             <div class="container">
-                <div class="section-header reveal">
-                    <h2 class="section-title">Pourquoi choisir Hillcrest&nbsp;?</h2>
-                    <p class="section-intro">Depuis plus de 15 ans, Hillcrest accompagne les familles qui souhaitent offrir à leur enfant une expérience unique. Nous ne proposons pas de séjours linguistiques&nbsp;: nous organisons de véritables intégrations scolaires, où votre enfant devient élève à part entière d'un établissement étranger.</p>
+                <div class="encadrement-header reveal">
+                    <h2 class="section-title section-title--left">Encadrement et suivi</h2>
+                    <p class="encadrement-lead">Confier son enfant, c'est d'abord savoir qui veille sur lui. Avant, pendant et après le séjour, voici ce sur quoi vous pouvez compter.</p>
                 </div>
-                <div class="benefits-grid">
-                    <div class="benefit-card reveal" style="--delay: 0.05s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                        </div>
-                        <h3>Expertise reconnue</h3>
-                        <p>Une équipe de professionnels de l'éducation franco-anglophone spécialisée dans les systèmes scolaires britannique et américain.</p>
+                <ol class="encadrement-phases">
+                    <li class="phase reveal" style="--delay: 0.05s">
+                        <h3 class="phase-title">Avant le départ</h3>
+                        <ul class="phase-list">
+                            <li>L'encadrement prévu vous est présenté en détail&nbsp;: interlocuteurs sur place, règles de vie, contacts d'urgence.</li>
+                            <li>Internat avec équipe encadrante ou famille d'accueil sélectionnée par l'établissement ou l'organisme d'accueil.</li>
+                            <li>Les démarches à prévoir (visa, assurance) et leur calendrier, pour les anticiper.</li>
+                        </ul>
+                    </li>
+                    <li class="phase reveal" style="--delay: 0.15s">
+                        <h3 class="phase-title">Pendant le séjour</h3>
+                        <ul class="phase-list">
+                            <li>Un interlocuteur unique, joignable pendant toute la durée du séjour.</li>
+                            <li>Des points réguliers avec vous et avec votre enfant.</li>
+                            <li>Les bulletins de l'établissement d'accueil, pour suivre sa scolarité.</li>
+                        </ul>
+                    </li>
+                    <li class="phase reveal" style="--delay: 0.25s">
+                        <h3 class="phase-title">Au retour</h3>
+                        <ul class="phase-list">
+                            <li>La reprise de la scolarité en France se prépare en amont du départ.</li>
+                            <li>Choix des matières, documents à conserver, échanges avec l'établissement d'origine.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== L'APPROCHE HILLCREST ===== -->
+        <section class="section section--pourquoi" id="approche">
+            <div class="container">
+                <div class="approche-intro">
+                    <div class="approche-text reveal">
+                        <h2 class="section-title section-title--left">Le sur-mesure</h2>
+                        <p class="approche-lead">Chez Hillcrest, aucun séjour n'est standardisé. Qu'il s'agisse d'une année scolaire au sein d'un établissement étranger ou d'un été pour progresser en anglais, chaque projet est construit sur mesure, à partir du profil, des envies et des ambitions de votre enfant.</p>
                     </div>
-                    <div class="benefit-card reveal" style="--delay: 0.1s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                        </div>
-                        <h3>Établissements rigoureusement sélectionnés</h3>
-                        <p>Nous sélectionnons chaque établissement selon des critères stricts de qualité, d'accompagnement et de sécurité.</p>
+                    <figure class="approche-photo reveal" style="--delay: 0.15s">
+                        <img src="assets/images/lyceens-nz.jpg" alt="Groupe d'élèves en uniforme dans leur établissement" width="860" height="500" loading="lazy">
+                    </figure>
+                </div>
+                <div class="engagements">
+                    <div class="engagement reveal" style="--delay: 0.05s">
+                        <h3>Une double culture scolaire</h3>
+                        <p>Une connaissance intime des systèmes scolaires français et anglo-saxons, de leurs exigences comme de leurs codes, pour recommander à chaque élève l'établissement qui lui correspond.</p>
                     </div>
-                    <div class="benefit-card reveal" style="--delay: 0.15s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                        </div>
-                        <h3>Accompagnement de la famille</h3>
-                        <p>Accompagnement personnalisé dans les démarches d'inscription et dans le choix des programmes.</p>
-                    </div>
-                    <div class="benefit-card reveal" style="--delay: 0.2s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-                        </div>
-                        <h3>Reconnaissance académique</h3>
-                        <p>Nous veillons à la compatibilité des cursus pour une réintégration fluide dans le système français.</p>
-                    </div>
-                    <div class="benefit-card reveal" style="--delay: 0.25s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                        </div>
-                        <h3>Immersion authentique</h3>
-                        <p>Votre enfant sera pleinement immergé dans la culture locale et les pratiques scolaires de son établissement d'accueil.</p>
-                    </div>
-                    <div class="benefit-card reveal" style="--delay: 0.3s">
-                        <div class="benefit-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                        </div>
-                        <h3>Suivi continu</h3>
-                        <p>Dès l'inscription, nous assurons un lien permanent afin de garantir une expérience sereine et riche jusqu'à la fin du programme.</p>
+                    <div class="engagement reveal" style="--delay: 0.1s">
+                        <h3>Une sélection exigeante</h3>
+                        <p>Chaque établissement et chaque programme que nous recommandons est choisi selon des critères stricts de qualité, d'encadrement et de sécurité.</p>
                     </div>
                 </div>
             </div>
@@ -192,10 +299,9 @@
         <section class="section--slogan reveal" id="slogan">
             <div class="slogan-inner">
                 <span class="slogan-ornament" aria-hidden="true"></span>
-                <p class="slogan-eyebrow">Une aventure qui change une vie</p>
-                <h2 class="slogan-headline">Rejoignez-nous et vivez<br><em>l'expérience Hillcrest</em></h2>
+                <h2 class="slogan-headline">Chaque projet commence par une conversation, <em>jamais par un catalogue.</em></h2>
                 <span class="slogan-ornament" aria-hidden="true"></span>
-                <a href="#contact" class="btn btn-primary slogan-cta">Nous contacter</a>
+                <a href="#contact" class="btn btn-primary slogan-cta">Demander un entretien conseil</a>
             </div>
         </section>
 
@@ -209,31 +315,91 @@
                     <div class="step reveal" style="--delay: 0.1s">
                         <div class="step-marker"><span>1</span></div>
                         <div class="step-body">
-                            <h3>Premier contact</h3>
-                            <p>Entretien gratuit avec notre équipe pour comprendre votre projet et répondre à vos questions.</p>
+                            <h3>Entretien conseil</h3>
+                            <p>Un premier échange gratuit et sans engagement pour comprendre le profil de votre enfant et votre projet.</p>
                         </div>
                     </div>
                     <div class="step reveal" style="--delay: 0.2s">
                         <div class="step-marker"><span>2</span></div>
                         <div class="step-body">
-                            <h3>Candidature</h3>
-                            <p>Constitution du dossier, choix de la destination et de la durée. Nous vous guidons à chaque étape.</p>
+                            <h3>Proposition personnalisée</h3>
+                            <p>Destination, durée, établissement, formule&nbsp;: nous vous présentons une proposition construite pour votre enfant.</p>
                         </div>
                     </div>
                     <div class="step reveal" style="--delay: 0.3s">
                         <div class="step-marker"><span>3</span></div>
                         <div class="step-body">
-                            <h3>Placement</h3>
-                            <p>Sélection de l'établissement d'accueil et des matières adaptés au profil de votre enfant.</p>
+                            <h3>Dossier et inscription</h3>
+                            <p>Constitution du dossier, démarches et calendrier&nbsp;: nous vous guidons à chaque étape.</p>
                         </div>
                     </div>
                     <div class="step reveal" style="--delay: 0.4s">
                         <div class="step-marker"><span>4</span></div>
                         <div class="step-body">
                             <h3>Départ et suivi</h3>
-                            <p>Préparation au départ, accueil sur place et accompagnement pendant toute la durée du séjour.</p>
+                            <p>Préparation au départ, points réguliers avec vous et votre enfant pendant le séjour, puis préparation du retour.</p>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ===== -->
+        <section class="section section--faq" id="faq">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Questions fréquentes</h2>
+                    <p class="section-intro">Les réponses aux questions que se posent le plus souvent les parents. Pour tout le reste, parlons-en lors de l'entretien conseil.</p>
+                </div>
+                <div class="faq-list reveal">
+                    <details class="faq-item">
+                        <summary>À partir de quel âge mon enfant peut-il partir&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>La scolarité à l'étranger et les séjours linguistiques s'adressent aux élèves de 9 à 18 ans. Au-delà de l'âge, nous évaluons ensemble la maturité et l'envie de votre enfant lors de l'entretien conseil.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" open>
+                        <summary>Comment mon enfant est-il encadré sur place&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Selon le programme, votre enfant est hébergé en internat, avec une équipe encadrante présente au quotidien, ou en famille d'accueil sélectionnée par l'établissement ou l'organisme d'accueil. Avant chaque départ, nous vous présentons précisément l'encadrement prévu&nbsp;: interlocuteurs sur place, règles de vie, contacts d'urgence.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Faut-il un visa&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Les formalités varient selon le pays, la durée du séjour et la nationalité de l'élève (autorisation de voyage électronique, visa étudiant…). Nous vous indiquons les démarches à prévoir et le calendrier pour les anticiper&nbsp;; la demande est effectuée par la famille auprès des autorités compétentes.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quelle assurance prévoir&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Votre enfant doit être couvert pendant toute la durée du séjour en santé, rapatriement et responsabilité civile. Certains établissements imposent leur propre assurance&nbsp;: nous vous indiquons ce qui est requis pour chaque programme.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Comment se passe le suivi scolaire&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Votre enfant suit les cours et les évaluations de son établissement d'accueil, qui transmet ses bulletins. Nous faisons régulièrement le point avec vous et avec votre enfant, et nous préparons ensemble la suite du parcours.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>À quoi ressemble une journée en internat&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Chaque établissement a son propre rythme. Dans un internat britannique, une journée type commence par le petit-déjeuner, puis les cours s'enchaînent jusqu'au milieu de l'après-midi. Viennent ensuite le sport et les activités, puis une étude encadrée en soirée avant un temps libre. Le week-end, des sorties et des activités sont organisées.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Mon enfant pourra-t-il reprendre sa scolarité en France ensuite&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>La réintégration relève de l'établissement français. Nous vous accompagnons pour la préparer au mieux&nbsp;: choix des matières, documents à conserver, échanges avec l'établissement d'origine en amont du départ.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Combien coûte un projet&nbsp;?</summary>
+                        <div class="faq-answer">
+                            <p>Chaque projet fait l'objet d'une proposition personnalisée après un entretien conseil. Le coût dépend de la destination, de la durée, du type d'établissement et de l'hébergement.</p>
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
@@ -243,6 +409,7 @@
             <div class="container">
                 <div class="section-header reveal">
                     <h2 class="section-title">Parlons de votre projet</h2>
+                    <p class="section-intro">Un premier entretien conseil, gratuit et sans engagement, pour faire le point ensemble. Remplissez le formulaire ou appelez-nous au <a href="tel:+33675304928" class="text-link">06&nbsp;75&nbsp;30&nbsp;49&nbsp;28</a>.</p>
                 </div>
                 <div class="contact-grid">
                     <form class="contact-form reveal" id="contact-form" action="https://api.web3forms.com/submit" method="POST" style="--delay: 0.1s">
@@ -250,88 +417,104 @@
                         <input type="hidden" name="subject" value="Nouvelle demande d'entretien - Hillcrest">
                         <input type="hidden" name="from_name" value="Formulaire Hillcrest">
                         <input type="checkbox" name="botcheck" style="display:none">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="student-name">Prénom et nom de l'élève</label>
-                                <input type="text" id="student-name" name="student-name" required autocomplete="off">
+                        <p class="form-note">Tous les champs sont obligatoires, sauf mention contraire.</p>
+
+                        <div class="form-section" role="group" aria-labelledby="form-section-projet">
+                            <h3 class="form-section-title" id="form-section-projet">Le projet</h3>
+                            <fieldset class="form-fieldset">
+                                <legend>Quel projet&nbsp;?</legend>
+                                <div class="radio-group" id="projet-options">
+                                    <label class="radio-pill"><input type="radio" name="projet" value="Année scolaire à l'étranger" checked><span>Année scolaire à l'étranger</span></label>
+                                    <label class="radio-pill"><input type="radio" name="projet" value="Immersion scolaire"><span>Immersion scolaire</span></label>
+                                    <label class="radio-pill"><input type="radio" name="projet" value="Séjour linguistique"><span>Séjour linguistique</span></label>
+                                    <label class="radio-pill"><input type="radio" name="projet" value="Certification"><span>Certification</span></label>
+                                    <!-- STAND-BY : <label class="radio-pill"><input type="radio" name="projet" value="Stage en entreprise"><span>Stage en entreprise</span></label> -->
+                                </div>
+                            </fieldset>
+                            <fieldset class="form-fieldset">
+                                <legend>Destination souhaitée</legend>
+                                <div class="radio-group" id="destination-options">
+                                    <label class="radio-pill"><input type="radio" name="destination" value="À définir ensemble" checked><span>À définir ensemble</span></label>
+                                    <label class="radio-pill"><input type="radio" name="destination" value="Angleterre"><span>Angleterre</span></label>
+                                    <label class="radio-pill"><input type="radio" name="destination" value="États-Unis"><span>États-Unis</span></label>
+                                    <label class="radio-pill"><input type="radio" name="destination" value="Canada"><span>Canada</span></label>
+                                    <label class="radio-pill"><input type="radio" name="destination" value="Australie"><span>Australie</span></label>
+                                    <label class="radio-pill"><input type="radio" name="destination" value="Nouvelle-Zélande"><span>Nouvelle-Zélande</span></label>
+                                </div>
+                            </fieldset>
+                            <fieldset class="form-fieldset">
+                                <legend>Durée souhaitée</legend>
+                                <div class="radio-group" id="duree-options">
+                                    <label class="radio-pill"><input type="radio" name="duree" value="À définir ensemble" checked><span>À définir ensemble</span></label>
+                                    <label class="radio-pill"><input type="radio" name="duree" value="Un mois"><span>Un mois</span></label>
+                                    <label class="radio-pill"><input type="radio" name="duree" value="Trimestre"><span>Trimestre</span></label>
+                                    <label class="radio-pill"><input type="radio" name="duree" value="Semestre"><span>Semestre</span></label>
+                                    <label class="radio-pill"><input type="radio" name="duree" value="Année scolaire"><span>Année scolaire</span></label>
+                                </div>
+                            </fieldset>
+                        </div>
+
+                        <div class="form-section" role="group" aria-labelledby="form-section-coord">
+                            <h3 class="form-section-title" id="form-section-coord">L'élève et vos coordonnées</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-name">Prénom et nom de l'élève</label>
+                                    <input type="text" id="student-name" name="student-name" required maxlength="100" autocomplete="off">
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-age">Âge de l'élève</label>
+                                    <select id="student-age" name="student-age" required aria-describedby="age-hint">
+                                        <option value="" disabled selected>Sélectionner</option>
+                                        <option value="9">9 ans</option>
+                                        <option value="10">10 ans</option>
+                                        <option value="11">11 ans</option>
+                                        <option value="12">12 ans</option>
+                                        <option value="13">13 ans</option>
+                                        <option value="14">14 ans</option>
+                                        <option value="15">15 ans</option>
+                                        <option value="16">16 ans</option>
+                                        <option value="17">17 ans</option>
+                                        <option value="18">18 ans</option>
+                                    </select>
+                                    <p class="form-hint" id="age-hint" aria-live="polite">De 9 à 18 ans.</p>
+                                </div>
                             </div>
                             <div class="form-group">
-                                <label for="student-age">Âge de l'élève</label>
-                                <select id="student-age" name="student-age" required>
-                                    <option value="" disabled selected>Sélectionner</option>
-                                    <option value="14">14 ans</option>
-                                    <option value="15">15 ans</option>
-                                    <option value="16">16 ans</option>
-                                    <option value="17">17 ans</option>
-                                    <option value="18">18 ans</option>
-                                </select>
+                                <label for="parent-name">Prénom et nom du parent</label>
+                                <input type="text" id="parent-name" name="parent-name" required maxlength="100" autocomplete="name">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="email" name="email" required autocomplete="email">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Téléphone <span class="label-hint">(facultatif)</span></label>
+                                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                                </div>
                             </div>
                         </div>
-                        <div class="form-group">
-                            <label for="parent-name">Prénom et nom du parent</label>
-                            <input type="text" id="parent-name" name="parent-name" required autocomplete="name">
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" required autocomplete="email">
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Téléphone</label>
-                                <input type="tel" id="phone" name="phone" autocomplete="tel">
-                            </div>
-                        </div>
-                        <fieldset class="form-fieldset">
-                            <legend>Destination souhaitée</legend>
-                            <div class="radio-group">
-                                <label class="radio-pill">
-                                    <input type="radio" name="destination" value="angleterre">
-                                    <span>Angleterre</span>
-                                </label>
-                                <label class="radio-pill">
-                                    <input type="radio" name="destination" value="etats-unis">
-                                    <span>États-Unis</span>
-                                </label>
-                                <label class="radio-pill">
-                                    <input type="radio" name="destination" value="indecis" checked>
-                                    <span>Indécis(e)</span>
-                                </label>
-                            </div>
-                        </fieldset>
-                        <fieldset class="form-fieldset">
-                            <legend>Durée souhaitée</legend>
-                            <div class="radio-group">
-                                <label class="radio-pill">
-                                    <input type="radio" name="duree" value="trimestre">
-                                    <span>Trimestre</span>
-                                </label>
-                                <label class="radio-pill">
-                                    <input type="radio" name="duree" value="semestre">
-                                    <span>Semestre</span>
-                                </label>
-                                <label class="radio-pill">
-                                    <input type="radio" name="duree" value="annee">
-                                    <span>Année</span>
-                                </label>
-                                <label class="radio-pill">
-                                    <input type="radio" name="duree" value="indecis" checked>
-                                    <span>Indécis(e)</span>
-                                </label>
-                            </div>
-                        </fieldset>
+
                         <div class="form-group">
                             <label for="message">Message <span class="label-hint">(facultatif)</span></label>
-                            <textarea id="message" name="message" rows="4"></textarea>
+                            <textarea id="message" name="message" rows="4" maxlength="2000"></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-submit">Demander un entretien gratuit</button>
-                        <div id="form-result" class="form-result" aria-live="polite"></div>
-                        <div id="form-success" class="form-success" aria-live="polite">
+                        <div class="form-consent">
+                            <input type="checkbox" id="consent" name="consentement" value="Oui" required>
+                            <label for="consent">Je suis le parent ou le représentant légal de l'élève (ou l'élève majeur) et j'accepte que ces informations soient utilisées pour me recontacter au sujet de ce projet, conformément à la <a href="confidentialite.html">politique de confidentialité</a>.</label>
+                        </div>
+                        <p class="form-reassurance">Entretien gratuit et sans engagement. Vos informations servent uniquement à préparer cet échange.</p>
+                        <button type="submit" class="btn btn-primary btn-submit">Demander un entretien conseil</button>
+                        <div id="form-result" class="form-result" role="alert" tabindex="-1"></div>
+                        <div id="form-success" class="form-success">
                             <div class="form-success-inner">
-                                <div class="form-success-icon">
+                                <div class="form-success-icon" aria-hidden="true">
                                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
                                 </div>
-                                <h3>Demande envoyée&nbsp;!</h3>
-                                <p>Votre demande a bien été envoyée. Nous vous recontacterons très prochainement pour organiser votre entretien.</p>
+                                <h3 id="form-success-title" tabindex="-1">Demande bien reçue</h3>
+                                <p>Merci. Nous vous recontactons par e-mail ou par téléphone pour convenir d'un créneau d'entretien.</p>
+                                <p>Une question d'ici là&nbsp;? Appelez-nous au <a href="tel:+33675304928" class="text-link">06&nbsp;75&nbsp;30&nbsp;49&nbsp;28</a>.</p>
+                                <button type="button" class="btn btn-ghost" id="form-again">Faire une autre demande</button>
                             </div>
                         </div>
                     </form>
@@ -340,11 +523,11 @@
                             <h3>Contactez-nous</h3>
                             <div class="contact-detail">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                                <a href="mailto:hillcrest.france%40gmail.com">hillcrest.france@gmail.com</a>
+                                <a href="mailto:contact%40hillcrest.fr">contact@hillcrest.fr</a>
                             </div>
                             <div class="contact-detail">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                                <a href="tel:+33675304928">+33 6 75 30 49 28</a>
+                                <a href="tel:+33675304928">06&nbsp;75&nbsp;30&nbsp;49&nbsp;28</a>
                             </div>
                             <div class="contact-detail">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -352,7 +535,7 @@
                             </div>
                         </div>
                         <div class="contact-reassurance">
-                            <p>Entretien initial <strong>gratuit</strong> et sans engagement.</p>
+                            <p>Après l'entretien, vous recevez une <strong>proposition personnalisée</strong>, construite pour votre enfant.</p>
                         </div>
                     </aside>
                 </div>
@@ -366,21 +549,24 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <span class="footer-logo">HILLCREST</span>
-                <p>Spécialiste de la scolarité à l'étranger pour les élèves français.</p>
+                <p>Scolarité à l'étranger et séjours linguistiques pour les élèves de 9 à 18 ans. Agence de conseil basée à Toulouse.</p>
             </div>
             <div class="footer-col">
-                <h4>Navigation</h4>
+                <h2 class="footer-heading">Navigation</h2>
                 <ul>
-                    <li><a href="#programmes">Programmes</a></li>
-                    <li><a href="#pourquoi">Pourquoi Hillcrest</a></li>
+                    <li><a href="#offres">Nos programmes</a></li>
+                    <li><a href="#programmes">Scolarité à l'étranger</a></li>
+                    <li><a href="#encadrement">Encadrement et suivi</a></li>
+                    <li><a href="#approche">Le sur-mesure</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Informations</h4>
+                <h2 class="footer-heading">Informations</h2>
                 <ul>
-                    <li><a href="#">Mentions légales</a></li>
-                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    <li><a href="confidentialite.html">Politique de confidentialité</a></li>
                     <li><a href="mailto:contact%40hillcrest.fr">contact@hillcrest.fr</a></li>
                 </ul>
             </div>
@@ -394,6 +580,10 @@
 
     <script>
     (function () {
+        var PHONE_LINK = { href: 'tel:+33675304928', text: '06\u00a075\u00a030\u00a049\u00a028' };
+        var EMAIL_LINK = { href: 'mailto:contact%40hillcrest.fr', text: 'contact@hillcrest.fr' };
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
         /* --- Header scroll effect --- */
         var header = document.querySelector('.site-header');
         function onScroll() {
@@ -413,71 +603,235 @@
             overlay.classList.add('active');
             document.body.style.overflow = 'hidden';
             toggle.setAttribute('aria-expanded', 'true');
+            var firstLink = menu.querySelector('.nav-links a');
+            if (firstLink) firstLink.focus();
         }
-        function closeMenu() {
+        function closeMenu(returnFocus) {
+            if (!menu.classList.contains('open')) return;
             menu.classList.remove('open');
             overlay.classList.remove('active');
             document.body.style.overflow = '';
             toggle.setAttribute('aria-expanded', 'false');
+            if (returnFocus) toggle.focus();
         }
         toggle.addEventListener('click', openMenu);
-        closeBtn.addEventListener('click', closeMenu);
-        overlay.addEventListener('click', closeMenu);
+        closeBtn.addEventListener('click', function () { closeMenu(true); });
+        overlay.addEventListener('click', function () { closeMenu(true); });
         menu.querySelectorAll('a').forEach(function (a) {
-            a.addEventListener('click', closeMenu);
+            a.addEventListener('click', function () { closeMenu(false); });
+        });
+        document.addEventListener('keydown', function (e) {
+            if (!menu.classList.contains('open')) return;
+            if (e.key === 'Escape') { closeMenu(true); return; }
+            if (e.key !== 'Tab') return;
+            var focusables = menu.querySelectorAll('button, a[href]');
+            var first = focusables[0], last = focusables[focusables.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
         });
 
         /* --- Scroll reveal (IntersectionObserver) --- */
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) {
-                if (e.isIntersecting) {
-                    e.target.classList.add('revealed');
-                    io.unobserve(e.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        var revealEls = document.querySelectorAll('.reveal');
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+            revealEls.forEach(function (el) { el.classList.add('revealed'); });
+        } else {
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('revealed');
+                        io.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+            revealEls.forEach(function (el) { io.observe(el); });
+        }
 
-        document.querySelectorAll('.reveal').forEach(function (el) {
-            io.observe(el);
-        });
+        /* --- Formulaire : options selon le projet --- */
+        var A_DEFINIR = 'À définir ensemble';
+        var PROJETS = {
+            "Année scolaire à l'étranger": {
+                minAge: 9,
+                hint: 'De 9 à 18 ans.',
+                destinations: ['Angleterre', 'États-Unis', 'Canada', 'Australie', 'Nouvelle-Zélande'],
+                durees: ['Un semestre', 'Une année scolaire']
+            },
+            'Immersion scolaire': {
+                minAge: 9,
+                hint: 'De 9 à 18 ans.',
+                destinations: ['Angleterre', 'États-Unis', 'Canada', 'Australie', 'Nouvelle-Zélande'],
+                durees: ['Un mois', 'Un trimestre']
+            },
+            'Séjour linguistique': {
+                minAge: 9,
+                hint: 'De 9 à 18 ans.',
+                destinations: ['Angleterre', 'Irlande', 'Malte', 'États-Unis', 'Canada'],
+                durees: ['1 à 2 semaines', '3 à 4 semaines', "Plus d'un mois"]
+            },
+            'Certification': {
+                minAge: 9,
+                hint: 'De 9 à 18 ans, selon la certification visée.',
+                destinations: ['Angleterre', 'Irlande', 'Malte', 'États-Unis', 'Canada'],
+                durees: ['1 à 2 semaines', '3 à 4 semaines', "Plus d'un mois"]
+            },
+            /* STAND-BY : pas de radio « Stage en entreprise » pour le moment */
+            'Stage en entreprise': {
+                minAge: 16,
+                hint: 'Les stages en entreprise sont accessibles à partir de 16 ans.',
+                destinations: ['Malte', 'Dublin'],
+                durees: ['2 semaines', 'Un mois', "Plus d'un mois"]
+            }
+        };
 
-        /* --- Contact form (Web3Forms) --- */
         var contactForm = document.getElementById('contact-form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', async function (e) {
-                e.preventDefault();
-                var btn = contactForm.querySelector('.btn-submit');
-                var result = document.getElementById('form-result');
-                var successOverlay = document.getElementById('form-success');
-                var sent = false;
-                btn.disabled = true;
-                btn.textContent = 'Envoi en cours…';
-                result.className = 'form-result';
-                result.textContent = '';
-                try {
-                    var res = await fetch('https://api.web3forms.com/submit', {
-                        method: 'POST',
-                        body: new FormData(contactForm)
-                    });
-                    var data = await res.json();
-                    if (data.success) {
-                        sent = true;
-                        contactForm.reset();
-                        successOverlay.classList.add('is-visible');
-                    } else {
-                        throw new Error(data.message);
-                    }
-                } catch (err) {
-                    result.classList.add('form-result--error');
-                    result.textContent = 'Une erreur est survenue. Veuillez réessayer ou nous écrire directement à hillcrest.france@gmail.com.';
-                } finally {
-                    if (!sent) {
-                        btn.disabled = false;
-                        btn.textContent = 'Demander un entretien gratuit';
-                    }
-                }
+        if (!contactForm) return;
+
+        var ageSelect   = document.getElementById('student-age');
+        var ageHint     = document.getElementById('age-hint');
+        var destGroup   = document.getElementById('destination-options');
+        var dureeGroup  = document.getElementById('duree-options');
+        var submitBtn   = contactForm.querySelector('.btn-submit');
+        var result      = document.getElementById('form-result');
+        var successTitle = document.getElementById('form-success-title');
+        var againBtn    = document.getElementById('form-again');
+        var SUBMIT_LABEL = submitBtn.textContent;
+
+        function renderPills(container, name, values) {
+            var previous = container.querySelector('input:checked');
+            var keep = previous && values.indexOf(previous.value) !== -1 ? previous.value : A_DEFINIR;
+            container.innerHTML = '';
+            [A_DEFINIR].concat(values).forEach(function (value) {
+                var label = document.createElement('label');
+                label.className = 'radio-pill';
+                var input = document.createElement('input');
+                input.type = 'radio';
+                input.name = name;
+                input.value = value;
+                input.checked = value === keep;
+                var span = document.createElement('span');
+                span.textContent = value;
+                label.appendChild(input);
+                label.appendChild(span);
+                container.appendChild(label);
             });
         }
+
+        function currentProjet() {
+            var checked = contactForm.querySelector('input[name="projet"]:checked');
+            return checked ? checked.value : "Année scolaire à l'étranger";
+        }
+
+        function updateForm() {
+            var cfg = PROJETS[currentProjet()];
+            renderPills(destGroup, 'destination', cfg.destinations);
+            renderPills(dureeGroup, 'duree', cfg.durees);
+            Array.prototype.forEach.call(ageSelect.options, function (opt) {
+                if (!opt.value) return;
+                opt.disabled = parseInt(opt.value, 10) < cfg.minAge;
+            });
+            var hint = cfg.hint;
+            if (ageSelect.value && parseInt(ageSelect.value, 10) < cfg.minAge) {
+                hint = "L'âge indiqué (" + ageSelect.value + ' ans) a été retiré : ' + hint.charAt(0).toLowerCase() + hint.slice(1);
+                ageSelect.value = '';
+            }
+            ageHint.textContent = hint;
+        }
+
+        function selectProjet(projet, destination) {
+            var radio = contactForm.querySelector('input[name="projet"][value="' + projet + '"]');
+            if (!radio) return;
+            radio.checked = true;
+            updateForm();
+            if (destination) {
+                var dest = destGroup.querySelector('input[value="' + destination + '"]');
+                if (dest) dest.checked = true;
+            }
+        }
+
+        contactForm.querySelectorAll('input[name="projet"]').forEach(function (r) {
+            r.addEventListener('change', updateForm);
+        });
+        updateForm();
+
+        /* Liens « Parler de ce projet » : présélection dans le formulaire */
+        document.querySelectorAll('[data-projet]').forEach(function (link) {
+            link.addEventListener('click', function () {
+                selectProjet(link.getAttribute('data-projet'), link.getAttribute('data-destination'));
+            });
+        });
+
+        /* message : texte simple, ou liste de morceaux (texte ou {href, text} pour un lien) */
+        function showError(message) {
+            result.className = 'form-result form-result--error';
+            result.textContent = '';
+            [].concat(message).forEach(function (part) {
+                if (typeof part === 'string') {
+                    result.appendChild(document.createTextNode(part));
+                } else {
+                    var a = document.createElement('a');
+                    a.href = part.href;
+                    a.className = 'text-link';
+                    a.textContent = part.text;
+                    result.appendChild(a);
+                }
+            });
+            result.focus();
+        }
+
+        function resetSubmit() {
+            submitBtn.disabled = false;
+            submitBtn.removeAttribute('aria-busy');
+            submitBtn.textContent = SUBMIT_LABEL;
+        }
+
+        /* Champs invalides : un seul message récapitulatif */
+        contactForm.addEventListener('invalid', function () {
+            result.className = 'form-result form-result--error';
+            result.textContent = 'Merci de compléter les champs signalés en rouge avant l\'envoi.';
+        }, true);
+
+        /* --- Envoi (Web3Forms) --- */
+        contactForm.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            submitBtn.disabled = true;
+            submitBtn.setAttribute('aria-busy', 'true');
+            submitBtn.textContent = 'Envoi en cours…';
+            result.className = 'form-result';
+            result.textContent = '';
+
+            var controller = 'AbortController' in window ? new AbortController() : null;
+            var timer = controller ? setTimeout(function () { controller.abort(); }, 15000) : null;
+
+            try {
+                var res = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: new FormData(contactForm),
+                    signal: controller ? controller.signal : undefined
+                });
+                var data = await res.json().catch(function () { return {}; });
+                if (!res.ok || !data.success) {
+                    showError(["Votre demande n'a pas pu être envoyée. Réessayez dans un instant, ou contactez-nous directement au ", PHONE_LINK, ' ou à ', EMAIL_LINK, '.']);
+                    resetSubmit();
+                    return;
+                }
+                contactForm.reset();
+                updateForm();
+                resetSubmit();
+                contactForm.classList.add('is-sent');
+                contactForm.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+                successTitle.focus({ preventScroll: true });
+            } catch (err) {
+                showError(["La connexion a échoué et votre demande n'est pas partie. Vérifiez votre connexion Internet puis réessayez, ou appelez-nous au ", PHONE_LINK, '.']);
+                resetSubmit();
+            } finally {
+                if (timer) clearTimeout(timer);
+            }
+        });
+
+        againBtn.addEventListener('click', function () {
+            contactForm.classList.remove('is-sent');
+            var first = contactForm.querySelector('input[name="projet"]:checked');
+            if (first) first.focus();
+        });
     })();
     </script>
 

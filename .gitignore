@@ -1,0 +1,14 @@
+# Fichiers de travail, à ne pas publier sur GitHub Pages
+
+# Cahier des charges et photos sources
+cdc/
+
+# Notes d'administration (domaine, hébergement)
+admin-web-hillcrest.txt
+
+# Données de l'outil de design Impeccable (audits, sessions)
+.impeccable/
+
+# Documents internes (positionnement, consignes pour les agents IA)
+AGENTS.md
+PRODUCT.md
