@@ -38,7 +38,7 @@
             Adresse&nbsp;: domiciliation en cours, 31130 Balma, France<br>
             SIRET&nbsp;: 983&nbsp;668&nbsp;773&nbsp;00028<br>
             Téléphone&nbsp;: <a href="tel:+33675304928">+33 6 75 30 49 28</a><br>
-            E-mail&nbsp;: <a href="mailto:contact%40hillcrest.fr">contact@hillcrest.fr</a>
+            E-mail&nbsp;: <span class="js-email" data-u="contact" data-d="hillcrest.fr">contact [arobase] hillcrest.fr</span>
         </p>
 
         <h2>Responsable de la publication</h2>
@@ -70,5 +70,15 @@
         </div>
     </footer>
 
+    <script>
+    /* Adresse e-mail reconstituée au chargement : absente du HTML brut (anti-collecte) */
+    document.querySelectorAll('.js-email').forEach(function (el) {
+        var addr = el.getAttribute('data-u') + '\u0040' + el.getAttribute('data-d');
+        var a = document.createElement('a');
+        a.href = 'mailto:' + addr;
+        a.textContent = addr;
+        el.replaceWith(a);
+    });
+    </script>
 </body>
 </html>

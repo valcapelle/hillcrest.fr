@@ -35,7 +35,7 @@
         <p>Hillcrest attache une grande importance à la protection des données personnelles, en particulier lorsqu'elles concernent des mineurs. Cette page explique quelles données nous collectons, pourquoi, et quels sont vos droits, conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés.</p>
 
         <h2>Responsable du traitement</h2>
-        <p>Valérie CAPELLE EI, exerçant sous le nom commercial Hillcrest (coordonnées complètes dans les <a href="mentions-legales.html">mentions légales</a>). Contact&nbsp;: <a href="mailto:contact%40hillcrest.fr">contact@hillcrest.fr</a>.</p>
+        <p>Valérie CAPELLE EI, exerçant sous le nom commercial Hillcrest (coordonnées complètes dans les <a href="mentions-legales.html">mentions légales</a>). Contact&nbsp;: <span class="js-email" data-u="contact" data-d="hillcrest.fr">contact [arobase] hillcrest.fr</span>.</p>
 
         <h2>Données collectées</h2>
         <p>Via le formulaire de contact, nous collectons uniquement les données que vous nous transmettez&nbsp;:</p>
@@ -57,7 +57,7 @@
         <p>Les données sont conservées 3 ans à compter de notre dernier échange, sauf si vous demandez leur suppression avant ce délai. Si un projet est engagé, les données nécessaires à son suivi sont conservées pendant la durée de la relation, puis selon les obligations légales applicables.</p>
 
         <h2>Vos droits</h2>
-        <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition au traitement de vos données, ainsi que d'un droit à la portabilité. Vous pouvez retirer votre consentement à tout moment. Pour exercer ces droits, écrivez-nous à <a href="mailto:contact%40hillcrest.fr">contact@hillcrest.fr</a>.</p>
+        <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition au traitement de vos données, ainsi que d'un droit à la portabilité. Vous pouvez retirer votre consentement à tout moment. Pour exercer ces droits, écrivez-nous à <span class="js-email" data-u="contact" data-d="hillcrest.fr">contact [arobase] hillcrest.fr</span>.</p>
         <p>Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr" rel="noopener">www.cnil.fr</a>).</p>
 
         <h2>Cookies et services tiers</h2>
@@ -72,5 +72,15 @@
         </div>
     </footer>
 
+    <script>
+    /* Adresse e-mail reconstituée au chargement : absente du HTML brut (anti-collecte) */
+    document.querySelectorAll('.js-email').forEach(function (el) {
+        var addr = el.getAttribute('data-u') + '\u0040' + el.getAttribute('data-d');
+        var a = document.createElement('a');
+        a.href = 'mailto:' + addr;
+        a.textContent = addr;
+        el.replaceWith(a);
+    });
+    </script>
 </body>
 </html>
